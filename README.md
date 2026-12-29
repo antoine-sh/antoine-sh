@@ -9,13 +9,15 @@
 <img src="https://komarev.com/ghpvc/?username=ajeanselme" alt="ajeanselme" />
 
 <!--START_SECTION:waka-->
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-367.01%20million%20lines%20of%20code-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C479%20hrs%2030%20mins-blue?style=flat)
+
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-367.02%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 1.8 MB Used in GitHub's Storage 
  > 
-> 🏆 2,019 Contributions in the Year 2026
+> 🏆 2,089 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -26,10 +28,10 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                3677 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.29 % 
-🌆 Daytime                12106 commits       ███████████░░░░░░░░░░░░░░   43.75 % 
-🌃 Evening                10548 commits       ██████████░░░░░░░░░░░░░░░   38.12 % 
-🌙 Night                  1337 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.83 % 
+🌞 Morning                3677 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.26 % 
+🌆 Daytime                12145 commits       ███████████░░░░░░░░░░░░░░   43.80 % 
+🌃 Evening                10570 commits       ██████████░░░░░░░░░░░░░░░   38.12 % 
+🌙 Night                  1337 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.82 % 
 ```
 
 
@@ -52,7 +54,7 @@ Lua                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 13:12:20 UTC
+ Last Updated on 29/12/2026 19:35:12 UTC
 <!--END_SECTION:waka-->
 
 <br />
